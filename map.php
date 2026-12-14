@@ -178,13 +178,13 @@ if($type == 0)
 {
 	echo "<a href='emp_look.php'>to see fellow employee,</a>";
 	
-	echo "<a href='        .php'>  ,</a>";
+	echo "<a href='temp.php'>  ,</a>";
 	
-	echo "<a href='        .php'>Remove an book,</a>";
+	echo "<a href='temp.php'>Remove an book,</a>";
 	
-    echo "<a href='        .php'>add an book</a>,";
+    echo "<a href='temp.php'>add an book</a>,";
 	
-	echo "<a href='        .php'>see prices of all books</a>";
+	echo "<a href='temp.php'>see prices of all books</a>";
 	
 }
 else
