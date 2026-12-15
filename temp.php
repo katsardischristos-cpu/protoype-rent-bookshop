@@ -6,6 +6,8 @@
 
 <?php
 echo 'not available';
+echo "<a href='account.php'>go back,</a>";
+
 ?> 
 
 </body>
