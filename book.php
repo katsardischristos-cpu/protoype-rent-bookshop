@@ -8,14 +8,6 @@ public $book_author;
 public $book_status;
 public $available_books = array();
 
-/*function __construct($username, $password, $name,$type) {
-    $this->username = $username;
-    $this->password = $password;
-	$this->name = $name;
-    $this->type = $type;
-  }
-*/
-
  // Method to login
   function search_books() {
 	
@@ -38,7 +30,7 @@ public $available_books = array();
 			
     }
  else {
-	 echo "NOT";
+	 echo "doesnt exist wait to part B";
 	 die();
   
 }
@@ -83,12 +75,17 @@ if (mysqli_num_rows($result) > 0) {
 }
 else
 {
-header('Location: reserve_new.php');  	
+header('Location: resver_book.php');  	
 } 
 
 	 
  }
 }
+
+
+?>
+
+
 
 
 ?>
