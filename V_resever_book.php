@@ -1,16 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-<?php
 
-/*$books+array(
-array("book_id"=>1,  "book_title"=>"book1",  "book_author"=>"author1"),
-array("book_id"=>2,  "book_title"=>"book2",  "book_author"=>"author2"),
-array("book_id"=>3,  "book_title"=>"book3",  "book_author"=>"author3"),
-array("book_id"=>4,  "book_title"=>"book4",  "book_author"=>"author4"),
-);*/
-
-?>
 
 <h1> rent books</h1>
 <p> select one of the books to rent</p>
