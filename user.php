@@ -1,4 +1,4 @@
-?php
+<?php
 include "model/database.php";
 class user{
 
