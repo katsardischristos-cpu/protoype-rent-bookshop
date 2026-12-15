@@ -156,7 +156,7 @@ echo "<br>";
 echo "<a href='logout.php?a=1'>Logout,</a>";
 if($type == 0)
 {
-	echo "<a href='emp_look.php'>to see fellow employee,</a>";
+	echo "<a href='temp.php'>to see fellow employee,</a>";
 	
 	echo "<a href='temp.php'>  ,</a>";
 	
