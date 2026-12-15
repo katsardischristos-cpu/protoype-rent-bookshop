@@ -23,7 +23,7 @@ $appbook->reserve($book_choice,$_SESSION['user'],date("Y/m/d") );
 else
 {
 $appbook->search_books();
-include "view/V_reserve_new.php";
+include "view/V_resever_book.php";
 }
 
 ?>
