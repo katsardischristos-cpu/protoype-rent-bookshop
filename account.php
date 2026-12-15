@@ -154,6 +154,8 @@ $type = $_SESSION['type'];
 
 echo "<br>";
 echo "<a href='logout.php?a=1'>Logout,</a>";
+
+
 if($type == 0)
 {
 	echo "<a href='temp.php'>to see fellow employee,</a>";
@@ -165,10 +167,13 @@ if($type == 0)
     echo "<a href='temp.php'>add an book</a>,";
 	
 	echo "<a href='temp.php'>see prices of all books</a>";
+	
 }
 else
 {
-		
+echo "<a href='temp.php'>Remove an book,</a>";
+ echo "<a href='temp.php'>add an book</a>,";	
+	echo "<a href='temp.php'>see prices of all books</a>";		
 }
 ?>
 
