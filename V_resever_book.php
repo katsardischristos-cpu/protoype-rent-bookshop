@@ -23,7 +23,7 @@
   
   </select>
   <br><br>
-  <input type="submit" value="Submit">
+ <a class="nav-link active" href="temp.php">sumbit</a>
 </form>
 
 
