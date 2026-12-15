@@ -1,33 +1,32 @@
 <!DOCTYPE html>
 <html>
+<title> book store prototype</title>
 <body>
+<h1>Reserve a book</h1>
 
-
-<h1> rent books</h1>
-<p> select one of the books to rent</p>
+<p>Available books for reservation</p>
 
 <form>
-<label for="books">choose a book to rent:</label>
-<select name="book" id="books">
+  <label for="book_choice">Choose a book:</label>
+  <select name="book_choice" id="book_choice">
+ <?php
 
-<?php
-
-
-foreach ($appbook->available_books as $x => $y) {
-  echo "<option value='";
-    echo $y['book_id'];
-    echo "'>";
-    echo "title: ".$y ['book_title']."author: ".$y['book_author'];
-    echo "</option>";
-  
+ foreach ($appbook->available_books as  $y) {
+	echo  "<option value='";
+	echo $y['book_id'];
+	echo "'>";
+	echo "Title: ".$y['book_title']." Author: ". $y['book_author'];
+	echo "</option>";
 }
+
+?> 
+  
   </select>
   <br><br>
   <input type="submit" value="Submit">
 </form>
 
+
+
 </body>
 </html>
-
-?>
-
