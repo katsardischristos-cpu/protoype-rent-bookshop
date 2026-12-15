@@ -1,9 +1,10 @@
-<?php
+?php
 include "model/database.php";
 class user{
 
 public $username;
 public $password;
+public $hash;
 public $name;
 public $type;
 
@@ -23,11 +24,13 @@ $sql = "SELECT * FROM users";
 $result = mysqli_query($mydb->conn, $sql);
 if (mysqli_num_rows($result) > 0) {
   while($row = mysqli_fetch_assoc($result)) {
-	  if($row["username"]==$this->username && $row["password"]==$this->password)
+	  
+  if($row["username"]==$this->username && password_verify($this->password, $row["password"]))
 	  {
 		$_SESSION['user'] = $this->username;
 		$_SESSION['type'] = $row["type"];
-		header('Location: account.php');  
+		header('Location: account.php');
+		
 	  }
   }
 } else {
@@ -36,11 +39,14 @@ if (mysqli_num_rows($result) > 0) {
   }
   function signup() {
 
-
 $mydb = new database();
 $mydb->create_connection();
-$sql = "SELECT * FROM users where username = '$this->username'";
-$result = mysqli_query($mydb->conn, $sql);
+
+$sql = "SELECT * FROM users where username=?";
+$prepared=mysqli_prepare ($mydb->conn,$sql);
+mysqli_stmt_bind_param($prepared,"s",$this->username);
+mysqli_stmt_execute($prepared);
+$result=mysqli_stmt_get_result($prepared);
 
 if (mysqli_num_rows($result) > 0) {
  
@@ -48,7 +54,8 @@ if (mysqli_num_rows($result) > 0) {
 }
  else 
 {
-  $sql ="INSERT INTO users VALUES ('$this->username', '$this->password', '$this->name', $this->type)";
+	$this->hash=password_hash($this->password,PASSWORD_DEFAULT);
+  $sql ="INSERT INTO users VALUES ('$this->username', '$this->hash', '$this->name', $this->type)";
   if(mysqli_query($mydb->conn, $sql))
   {
 	  header('Location: login.php');  
@@ -60,5 +67,4 @@ if (mysqli_num_rows($result) > 0) {
 }
 }
 ?>
-
 
