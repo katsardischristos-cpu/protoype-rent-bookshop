@@ -20,47 +20,40 @@
 </head>
 <body>
 
-<div class="container">
- <div> 
+<<div> 
   <img src="pict.jpg" alt="pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
-  </div> 
-  
- <div> 
-  <img src="pict.jpg" alt="pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
    
  <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
   
  <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
   
   <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
   
   <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
   
   <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
   
   <div> 
   <img src="pict.jpg" alt="Pic" width="150" height="150">
-   <a class="nav-link active" href="not.php">rent</a>
+   <a class="nav-link active" href="temp.php">rent</a>
   </div> 
-  
   
 </div>
 
